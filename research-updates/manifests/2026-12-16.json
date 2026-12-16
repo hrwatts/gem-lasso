@@ -1,0 +1,115 @@
+{
+  "schema_version": 2,
+  "manifest_format": "compact-v2",
+  "repository": "hrwatts/gem-lasso",
+  "logical_date": "2026-12-16",
+  "result": "qualifying_material",
+  "generator": {
+    "name": "repository-steward",
+    "version": "0.3.0"
+  },
+  "base_sha": "cf3f97c1588bdfa9afd7fbcb1fd717d992ad7552",
+  "configuration_sha256": "sha256:9d85537a7065284a10e3ba2104eba523984a55ebd87aa8c15c57f3224760c966",
+  "plan_sha256": "sha256:afaba3b70e6fae46ef1a7e47063f909d056603c3a8b50127a7cca8bda7c10550",
+  "files": [
+    {
+      "path": "research-updates/2026/2026-12-16.md",
+      "sha256": "sha256:31d046a12540515df3b94b91e087c1ed90ee6b21d9faecfad61255614400d93c",
+      "bytes": 542
+    },
+    {
+      "path": "research-updates/index.md",
+      "sha256": "sha256:34703d4e9c93c2531c170e51e383cd72b8887db072ca71c9b34b1b0858876c5a",
+      "bytes": 117
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "arxiv-gem-lasso",
+      "source_type": "arxiv",
+      "retrieved_at": "2026-12-16T18:40:34.338Z",
+      "request_sha256": "sha256:29b7510241f6ac87f605c9fa7c24c29f3b9cf4a17b1bc035a4ebe02712bbd8da",
+      "response_sha256": "sha256:2148273d1e7d5a35655c8034e53eb382e76bca10a257fdb90078b2e59a8077d8",
+      "response_bytes": 216733
+    },
+    {
+      "source_id": "crossref-gem-lasso",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-16T18:40:36.378Z",
+      "request_sha256": "sha256:c6220a1e976d6f6b7528d7532f9b186cd2449ce5edf395c70a7bbcdca98132c2",
+      "response_sha256": "sha256:0890fcd182ea67c62803b61d2297e925371610553cf4f209ef3e28dd5fb62ba5",
+      "response_bytes": 1149252
+    },
+    {
+      "source_id": "crossref-gem-lasso",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-16T18:40:40.050Z",
+      "request_sha256": "sha256:c5a46766187a92e15161f2c775ddf0d53c83594b94bef870ca5ddb87fb314b6e",
+      "response_sha256": "sha256:bedf8a4cd238b0a4c98de842440c0808e5540fdd3087231c95c68a7500a897f3",
+      "response_bytes": 1054754
+    },
+    {
+      "source_id": "crossref-gem-lasso",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-16T18:40:44.614Z",
+      "request_sha256": "sha256:1fe3cafa43bcd6ca5f2fced3fa1eba6d65b71a231a99b851c2c9593ee17cac0d",
+      "response_sha256": "sha256:99b795c437e2b8ec83624328bdfcc1ad0453a8e9bccb7a0653b5cd2f58f74e3b",
+      "response_bytes": 1017164
+    },
+    {
+      "source_id": "crossref-gem-lasso",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-16T18:40:49.069Z",
+      "request_sha256": "sha256:8acfcf9664daabc27e03ae06dc5af9c54d9c290e3ba9f5033bcf50c793cb29bd",
+      "response_sha256": "sha256:1d61d6894c14456058c7a4da1b8603fe16232228462cd85cbd3ba1a2dc6ad4c1",
+      "response_bytes": 831276
+    },
+    {
+      "source_id": "crossref-gem-lasso",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-16T18:40:54.274Z",
+      "request_sha256": "sha256:a9fc031fd4b8005f995d187bd255f091b588d988ccad474e0d62ffd83921e8a4",
+      "response_sha256": "sha256:c853fea7461bbe1e5d41b3342cddf5f7b54ef862841db0b8b2fbe72f2f1dd4fe",
+      "response_bytes": 739329
+    }
+  ],
+  "selection": {
+    "evaluated": 600,
+    "accepted": 1,
+    "rejected": 599,
+    "rejected_by_reason": {
+      "older_than_maximum_age": 599
+    }
+  },
+  "accepted_items": [
+    {
+      "stable_id": "arxiv:2612.18593",
+      "source_id": "arxiv-gem-lasso",
+      "title": "The $γ$-lasso for sparse precision matrix estimation: Existence and finite sample breakdown points",
+      "published_at": "2026-12-11T14:38:31.000Z",
+      "identifiers": {
+        "doi": null,
+        "pmid": null,
+        "arxiv": "2612.18593"
+      },
+      "url": "https://arxiv.org/abs/2612.18593",
+      "score": 19,
+      "matched_terms": [
+        "graphical",
+        "precision",
+        "sparse precision matrix"
+      ],
+      "snapshot_sha256": "sha256:2148273d1e7d5a35655c8034e53eb382e76bca10a257fdb90078b2e59a8077d8",
+      "metadata_sha256": "sha256:363e11c8193a5a6b1ca2e539b446fc8f24a6b097fcfae302f2344721afb39968",
+      "relationship": null
+    }
+  ],
+  "evidence": {
+    "store": "repository-steward",
+    "plan_path": "2026-12-16/hrwatts-gem-lasso/plans/9d85537a7065284a10e3ba2104eba523984a55ebd87aa8c15c57f3224760c966/plan.json",
+    "snapshots_path": "2026-12-16/hrwatts-gem-lasso/snapshots",
+    "retained_snapshots": 6,
+    "retained_decisions": 600,
+    "content_sha256": "sha256:afaba3b70e6fae46ef1a7e47063f909d056603c3a8b50127a7cca8bda7c10550"
+  }
+}
