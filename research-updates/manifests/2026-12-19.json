@@ -1,0 +1,94 @@
+{
+  "schema_version": 2,
+  "manifest_format": "compact-v2",
+  "repository": "hrwatts/gem-lasso",
+  "logical_date": "2026-12-19",
+  "result": "no_qualifying_material",
+  "generator": {
+    "name": "repository-steward",
+    "version": "0.3.0"
+  },
+  "base_sha": "c2c71251fa7561a619869e93b947720288dca7a4",
+  "configuration_sha256": "sha256:9d85537a7065284a10e3ba2104eba523984a55ebd87aa8c15c57f3224760c966",
+  "plan_sha256": "sha256:0e9d0248c05c54cc03d8936be40b646a74c09a25889ec71b2670983e5a785013",
+  "files": [
+    {
+      "path": "research-updates/2026/2026-12-19.md",
+      "sha256": "sha256:b0142e252766de7cbc1c9475b9e52a9d5166321576a7fd3dca4815cc62e5024a",
+      "bytes": 332
+    },
+    {
+      "path": "research-updates/index.md",
+      "sha256": "sha256:0eefb2f264b815843720cc6e9d88c6afa830ca5f523dc0648ec33fc7195df246",
+      "bytes": 264
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "arxiv-gem-lasso",
+      "source_type": "arxiv",
+      "retrieved_at": "2026-12-19T12:34:43.719Z",
+      "request_sha256": "sha256:29b7510241f6ac87f605c9fa7c24c29f3b9cf4a17b1bc035a4ebe02712bbd8da",
+      "response_sha256": "sha256:2900c7b613089971ee8b13cb841d211de521d1d2fd2bf6db693ed163a4f48d84",
+      "response_bytes": 216733
+    },
+    {
+      "source_id": "crossref-gem-lasso",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:34:43.874Z",
+      "request_sha256": "sha256:b95161b11e024349759aec11879cab0bb4b21e2da0ce821a86c39df77fb3569e",
+      "response_sha256": "sha256:302b13f24a7ce216272d4e7159b6ae8ddef81d0c12f1d94c9fb46fa923615a50",
+      "response_bytes": 1171754
+    },
+    {
+      "source_id": "crossref-gem-lasso",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:34:45.815Z",
+      "request_sha256": "sha256:02e5669fa4926c9a603741dade60c2c83bdf44742972336110cc36a406559a41",
+      "response_sha256": "sha256:9e12ef45717c70d9dd4be9c25c7ef590e86777bcb26f51ce3aa10173b5724863",
+      "response_bytes": 1062567
+    },
+    {
+      "source_id": "crossref-gem-lasso",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:34:47.739Z",
+      "request_sha256": "sha256:a5ed3db61ca1561df58d2ed2628061a3f09c049b2928eb2b1d38ca3c5660a994",
+      "response_sha256": "sha256:a71fe26a34358baee21126f1f38c3fe02784240ac3a22691302e4bfa18b68b46",
+      "response_bytes": 1028610
+    },
+    {
+      "source_id": "crossref-gem-lasso",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:34:49.725Z",
+      "request_sha256": "sha256:07932cfbe33e505a3c6b7d6fe61e9311e1d04b5b37943e450c40c5d63802b970",
+      "response_sha256": "sha256:b490b3b04894603c53079daa315616f9ffc44dbaea2dd05f389c0da2e8a2343b",
+      "response_bytes": 866981
+    },
+    {
+      "source_id": "crossref-gem-lasso",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:34:51.609Z",
+      "request_sha256": "sha256:9d1fb602e7b2fd8a41437912ec238186a2bee9a86e61fbc93bf9f2186aa5f23b",
+      "response_sha256": "sha256:ebb595d76c94f33c5d89cdde03041ac7d3a5b6656556843cd82af8462c337b8d",
+      "response_bytes": 943566
+    }
+  ],
+  "selection": {
+    "evaluated": 600,
+    "accepted": 0,
+    "rejected": 600,
+    "rejected_by_reason": {
+      "already_published": 1,
+      "older_than_maximum_age": 599
+    }
+  },
+  "accepted_items": [],
+  "evidence": {
+    "store": "repository-steward",
+    "plan_path": "2026-12-19/hrwatts-gem-lasso/plans/9d85537a7065284a10e3ba2104eba523984a55ebd87aa8c15c57f3224760c966/plan.json",
+    "snapshots_path": "2026-12-19/hrwatts-gem-lasso/snapshots",
+    "retained_snapshots": 6,
+    "retained_decisions": 600,
+    "content_sha256": "sha256:0e9d0248c05c54cc03d8936be40b646a74c09a25889ec71b2670983e5a785013"
+  }
+}
